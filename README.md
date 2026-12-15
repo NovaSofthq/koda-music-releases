@@ -41,4 +41,4 @@
 
 - **Studio Website:** [novasoft-solutions.de](https://novasoft-solutions.de)
 - **X / Updates:** [@novasoftHQ](https://x.com/novasoftHQ) · [@Seperate_Acc](https://x.com/Seperate_Acc)
-- **Bug Reports & Feedback:** Open an issue in the [Issues](../../issues) tab or contact `novasoft.support@gmail.com`.
+- **Bug Reports & Feedback:** Open an issue in the [Issues](../../issues) tab or contact `support@novasoft-solutions.de`.
